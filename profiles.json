@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "active_profile_id": "656e22a0ef",
+  "profiles": [
+    {
+      "id": "656e22a0ef",
+      "name": "生产91",
+      "steps": [
+        {
+          "id": "3af5ce7336",
+          "action_type": "mouse",
+          "key": "A",
+          "modifiers": [],
+          "button": "left",
+          "x": 1023,
+          "y": 840,
+          "screen_x": 1023,
+          "screen_y": 863,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "开始制作"
+        },
+        {
+          "id": "0644eda904",
+          "action_type": "key",
+          "key": "1",
+          "modifiers": [
+            "Shift"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "闲静"
+        },
+        {
+          "id": "b494afbe59",
+          "action_type": "key",
+          "key": "4",
+          "modifiers": [
+            "Shift"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "掌握"
+        },
+        {
+          "id": "462c4b91d5",
+          "action_type": "key",
+          "key": "Q",
+          "modifiers": [],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "精密制作"
+        },
+        {
+          "id": "6955196cab",
+          "action_type": "key",
+          "key": "3",
+          "modifiers": [
+            "Shift"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "长期俭约"
+        },
+        {
+          "id": "f6475b3ad6",
+          "action_type": "key",
+          "key": "2",
+          "modifiers": [
+            "Ctrl"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "坯料加工"
+        },
+        {
+          "id": "21712ae324",
+          "action_type": "key",
+          "key": "R",
+          "modifiers": [],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "改革"
+        },
+        {
+          "id": "aab6be16ae",
+          "action_type": "key",
+          "key": "2",
+          "modifiers": [
+            "Ctrl"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "坯料加工"
+        },
+        {
+          "id": "8573554a67",
+          "action_type": "key",
+          "key": "2",
+          "modifiers": [
+            "Ctrl"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "坯料加工"
+        },
+        {
+          "id": "009844dbab",
+          "action_type": "key",
+          "key": "2",
+          "modifiers": [
+            "Ctrl"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "坯料加工"
+        },
+        {
+          "id": "65455786cd",
+          "action_type": "key",
+          "key": "R",
+          "modifiers": [
+            "Ctrl"
+          ],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "比尔格的祝福"
+        },
+        {
+          "id": "b41f7e8588",
+          "action_type": "key",
+          "key": "5",
+          "modifiers": [],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "崇敬"
+        },
+        {
+          "id": "4b1eb660e9",
+          "action_type": "key",
+          "key": "2",
+          "modifiers": [],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "坯料制作"
+        },
+        {
+          "id": "19f14cb9fc",
+          "action_type": "key",
+          "key": "2",
+          "modifiers": [],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 2600,
+          "note": "坯料制作"
+        },
+        {
+          "id": "46180131cb",
+          "action_type": "key",
+          "key": "2",
+          "modifiers": [],
+          "button": "left",
+          "x": 0,
+          "y": 0,
+          "screen_x": 0,
+          "screen_y": 0,
+          "coord_mode": "window",
+          "hold_ms": 40,
+          "delay_after_ms": 5000,
+          "note": "坯料制作"
+        }
+      ],
+      "loop_count": 2,
+      "input_mode": "hybrid",
+      "target_window_title": "最终幻想XIV",
+      "target_process_name": "ffxiv_dx11.exe"
+    }
+  ]
+}
